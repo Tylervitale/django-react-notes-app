@@ -23,10 +23,6 @@ This is a full-stack note-taking application built with a Django REST Framework 
 - JavaScript (ES6+)
 - CSS3
 
-## Demo
-
-![GIF of the application's functionality](placeholder.gif)
-
 ## Project Structure
 
 - `frontend/`: Contains the React frontend application.

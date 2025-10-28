@@ -1,0 +1,51 @@
+.note-detail-container {
+  padding: 2rem;
+  max-width: 800px;
+  margin: 2rem auto;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.note-detail-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.note-detail-title {
+  font-size: 2rem;
+  color: #333;
+}
+
+.note-detail-content {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #555;
+}
+
+.back-button {
+  padding: 0.5rem 1rem;
+  background-color: #6c757d;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.back-button:hover {
+  background-color: #5a6268;
+}
+
+@media (max-width: 768px) {
+  .note-detail-container {
+    padding: 1rem;
+    margin: 1rem;
+  }
+
+  .note-detail-title {
+    font-size: 1.5rem;
+  }
+}

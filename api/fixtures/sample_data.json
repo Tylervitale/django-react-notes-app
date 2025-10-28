@@ -1,0 +1,20 @@
+[
+  {
+    "model": "api.note",
+    "pk": 1,
+    "fields": {
+      "title": "My First Note",
+      "content": "This is the content of my first note.",
+      "owner": 1
+    }
+  },
+  {
+    "model": "api.note",
+    "pk": 2,
+    "fields": {
+      "title": "My Second Note",
+      "content": "This is the content of my second note.",
+      "owner": 1
+    }
+  }
+]
